@@ -1,11 +1,10 @@
 module github.com/weave-lab/cachin
 
-go 1.20
+go 1.25
 
 require (
 	cloud.google.com/go/firestore v1.6.0
 	github.com/go-redis/redis v6.15.9+incompatible
-	github.com/spf13/afero v1.6.0
 )
 
 require (
